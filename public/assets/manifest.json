@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T04:47:08+00:00",
+  "note": "由 tools/assets/convert_backgrounds.py 產生；缺少的鍵由程式繪製備援。",
+  "assets": {
+    "bg.S01": {
+      "url": "assets/backgrounds/scene01-standby-background.webp",
+      "fullUrl": "assets/backgrounds/full/scene01-standby-background.webp",
+      "source": "assets-source/backgrounds/scene01-standby-background.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "0508bb93e8e7fd4cf3b755154ea50bcfdc6395f28f5f762f5ceb0b7344430caa",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "efc4e9330e668fc4fdd614fecc54ca96de2b02474025328340c043db9e7059cd",
+      "fullSha256": "b5f3d8433c26254663575f9477cbd87bf6bb6b7974082dc71b28aec8641d6bca",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 163900
+    },
+    "bg.S03": {
+      "url": "assets/backgrounds/scene03-dining-background.webp",
+      "fullUrl": "assets/backgrounds/full/scene03-dining-background.webp",
+      "source": "assets-source/backgrounds/scene03-dining-background.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "b6dd98553b3b0a4d4d27af0783446b47a722601a06aabe1be752c7d1b56faaad",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "ca4511a4c7e101d54a0ef541dafee37d33953652759f5e2079af0cdc114487ae",
+      "fullSha256": "ba18280e8fe8571f071a7c7e437d1d75791ff08f9a7cac411a5eaf113bf7c7ca",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 222408
+    },
+    "bg.S05": {
+      "url": "assets/backgrounds/scene05-zhuyin-stage.webp",
+      "fullUrl": "assets/backgrounds/full/scene05-zhuyin-stage.webp",
+      "source": "assets-source/backgrounds/scene05-zhuyin-stage.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "854b9bb8a23945e9a2b0ceeda694f3e737eceafb74eaf57642951853a33e4a36",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "b9e4362db5aefa5c6e30ae0cc4bd658d6d28d64bfc8db8a156f6130ca1f56a95",
+      "fullSha256": "a2da04cfb7200218dfe434d1cd6a7fcc896a2958585654792f5ace9ee04ab2a3",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 238818
+    },
+    "bg.S06": {
+      "url": "assets/backgrounds/scene06-quiz-stage.webp",
+      "fullUrl": "assets/backgrounds/full/scene06-quiz-stage.webp",
+      "source": "assets-source/backgrounds/scene06-quiz-stage.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "d4f3f663b23becca4552ef519ea654aa22983f32b65e7617af7a1a4598c66eef",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "2d39d0a3df673cec739f84eb27ddd7f445690f2e6a2bc6b9bae412984d3f88d8",
+      "fullSha256": "ad8608637bfa664642985e8280a47e2059e67928ac0c816398a49262609af53c",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 260548
+    },
+    "bg.S07": {
+      "url": "assets/backgrounds/scene07-mystery-stage.webp",
+      "fullUrl": "assets/backgrounds/full/scene07-mystery-stage.webp",
+      "source": "assets-source/backgrounds/scene07-mystery-stage.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "b6a8f67455ec2604e244840cd89b54253fe0e3d5f18d5ede380964654caf5103",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "1c83d393695a3bac72183dbb5185d015909c3f73e6cc1e57ad9c088315b0dbd7",
+      "fullSha256": "265c5593232e921dc6c89a6ff31877fdeb36997eb4d7698b71c75c032e8b70f3",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 75246
+    },
+    "bg.S08": {
+      "url": "assets/backgrounds/scene08-finale-stage.webp",
+      "fullUrl": "assets/backgrounds/full/scene08-finale-stage.webp",
+      "source": "assets-source/backgrounds/scene08-finale-stage.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "f4d4d6c921c9f7a72b9b5e73ca143d5803d412d82c1da5d81968e8d36f281546",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "2cbd6205e31795cf982895f4673c282af0702707de2b6d82a82bbef87061d96a",
+      "fullSha256": "769a6a4ee333e0f8631240f5791eed428b26086470cc64833f500fd23768f852",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 244854
+    },
+    "bg.S09": {
+      "url": "assets/backgrounds/scene09-closing-background.webp",
+      "fullUrl": "assets/backgrounds/full/scene09-closing-background.webp",
+      "source": "assets-source/backgrounds/scene09-closing-background.jpeg",
+      "sourceFormat": "JPEG",
+      "sourceSize": [
+        2688,
+        1512
+      ],
+      "sourceSha256": "fb4258ab0e7e0c9bcd7bd23044a5d738d59db337e771e94d86bbe54bab0aa87a",
+      "outputSize": [
+        1920,
+        1080
+      ],
+      "outputSha256": "4a752664a5ebfb71a236b1679d7153ca470cf187c15eecd77061200d4cf0dbae",
+      "fullSha256": "d40cf29043eaab61d4c24d40768aa227e6bbb4a1a052d346a129539a8e042f46",
+      "process": "Pillow 13.0.0: RGB, LANCZOS resize to 1920x1080, WebP quality=85 method=6",
+      "bytes": 246016
+    }
+  }
+}

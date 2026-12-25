@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "eventId": "christmas-2026",
+  "company": "活動小組",
+  "title": "歡樂聖誕・好禮滿載",
+  "tagline": "聖誕相聚・歡樂共享・人人有禮",
+  "organizer": "活動小組",
+  "date": "2026-12-24",
+  "timeZone": "Asia/Taipei",
+  "startTime": "12:00",
+  "endTime": "13:00",
+  "maxParticipants": 15,
+  "locale": "zh-TW",
+  "advanceMode": "manual",
+  "display": {
+    "width": 1920,
+    "height": 1080,
+    "minTestResolution": [
+      1280,
+      720
+    ],
+    "theme": "Cinematic Aurora Gala",
+    "hideSecretUntil": "S07",
+    "audioOutput": "presenter"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "活動待機畫面",
+      "plannedStart": null,
+      "plannedEnd": "12:00",
+      "animationSeconds": null,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S02",
+      "title": "歡樂聖誕・好禮滿載",
+      "plannedStart": "12:00",
+      "plannedEnd": "12:00",
+      "animationSeconds": 20,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S03",
+      "title": "聖誕暖心午宴",
+      "plannedStart": "12:00",
+      "plannedEnd": "12:20",
+      "animationSeconds": null,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S04",
+      "title": "叮叮噹・好運連線",
+      "plannedStart": "12:20",
+      "plannedEnd": "12:28",
+      "animationSeconds": null,
+      "redBagQuota": 3,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S05",
+      "title": "聖誕密碼・注音積分戰",
+      "plannedStart": "12:28",
+      "plannedEnd": "12:38",
+      "animationSeconds": null,
+      "redBagQuota": 3,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S06",
+      "title": "歡樂聖誕・知識搶答王",
+      "plannedStart": "12:38",
+      "plannedEnd": "12:48",
+      "animationSeconds": null,
+      "redBagQuota": 3,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S07",
+      "title": "聖誕老人偷偷來過",
+      "plannedStart": "12:48",
+      "plannedEnd": "12:52",
+      "animationSeconds": null,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": true
+    },
+    {
+      "id": "S08",
+      "title": "聖誕福袋大揭曉",
+      "plannedStart": "12:52",
+      "plannedEnd": "12:57",
+      "animationSeconds": null,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": false
+    },
+    {
+      "id": "S09",
+      "title": "留住歡樂聖誕時光",
+      "plannedStart": "12:57",
+      "plannedEnd": "13:00",
+      "animationSeconds": null,
+      "redBagQuota": 0,
+      "hiddenBeforeScene": false
+    }
+  ],
+  "bingo": {
+    "cardSetFile": "bingo-cards.json",
+    "drawMin": 1,
+    "drawMax": 50,
+    "cardSize": 5,
+    "freeCenter": false,
+    "requiredLines": 1,
+    "maxUniqueWinners": 3,
+    "drawWithoutReplacement": true,
+    "allowMiss": true,
+    "rollAnimationSeconds": 1.8,
+    "revealAnimationSeconds": 0.6,
+    "defaultManualDraw": true
+  },
+  "prizes": {
+    "green": {
+      "count": 15,
+      "unitValueTwd": 100,
+      "claimBy": "physicalSeatNumber",
+      "onePerPerson": true,
+      "seatLabels": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "red": {
+      "count": 9,
+      "physicalPool": true,
+      "preassignValue": false,
+      "perSceneQuota": {
+        "S04": 3,
+        "S05": 3,
+        "S06": 3
+      },
+      "allowCrossQuestionRepeatWinners": true,
+      "composition": [
+        {
+          "valueTwd": 1000,
+          "count": 1
+        },
+        {
+          "valueTwd": 500,
+          "count": 1
+        },
+        {
+          "valueTwd": 300,
+          "count": 1
+        },
+        {
+          "valueTwd": 200,
+          "count": 6
+        }
+      ],
+      "awardBy": {
+        "S04": "bingo-3-unique",
+        "S05": "score-top-3",
+        "S06": "score-top-3"
+      }
+    },
+    "grandPrize": {
+      "insideRedPool": true,
+      "celebrationAmountTwd": 1000,
+      "requiresPhysicalConfirmation": true,
+      "extraDraw": false
+    },
+    "budgetTwd": {
+      "green": 1500,
+      "red": 3000,
+      "total": 4500
+    }
+  },
+  "note": "Gate 2.1（2026-12-22）：紅袋 9 份（1000×1、500×1、300×1、200×6），綠袋 15 份×100；獎品總預算 4,500。千元為紅袋之一，實體隨機抽取，系統不預先分配金額或得主。金額組成只在主持人端與文件出現，不進入投影公開資料。",
+  "contest": {
+    "rosterMax": 15,
+    "separateScoreboards": true,
+    "boardTopRows": 6,
+    "boardEveryNQuestions": 3
+  },
+  "standby": {
+    "delayStepMinutes": 5,
+    "autoStart": false
+  }
+}

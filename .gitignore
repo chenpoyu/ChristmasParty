@@ -1,0 +1,36 @@
+node_modules/
+dist/
+release-out/
+/test-results/
+playwright-report/
+tests/e2e/.tmp/
+*.log
+.vite/
+!docs/**/*.log
+Gate2-Review.zip
+Gate2.1-Review.zip
+Gate3-Review.zip
+
+# 不公開：內部開發文件（檔案仍保留在本機）
+/CLAUDE-CODE-PROMPT.md
+/.claude/
+/docs/*
+!/docs/PRODUCT-SPEC.md
+!/docs/GAME-RULES.md
+!/docs/HOST-SCRIPT.md
+!/docs/gate3/
+/docs/gate3/*
+!/docs/gate3/LONGRUN-RECORD.md
+!/docs/gate3/HOST-QUICK-GUIDE.md
+!/docs/gate3/EMERGENCY-GUIDE.md
+!/docs/gate3/QUESTION-BANK-ANSWERS.md
+# 只公開 README 使用的截圖
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/main/
+/docs/screenshots/main/*
+!/docs/screenshots/main/P-S01-standby.png
+!/docs/screenshots/main/P-S04-bingo-drawn.png
+!/docs/screenshots/main/H-S04-1920.png
+!/docs/screenshots/main/P-S06-quiz-revealed.png
+!/docs/screenshots/main/P-S08-1-intro.png

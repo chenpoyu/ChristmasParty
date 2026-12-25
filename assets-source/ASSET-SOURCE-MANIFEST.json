@@ -1,0 +1,297 @@
+{
+  "project": "2026 聖誕活動",
+  "date": "2026-12-21",
+  "root": "assets-source",
+  "image_count": 12,
+  "background_count": 7,
+  "reference_count": 5,
+  "print_pdf_count": 2,
+  "notes": [
+    "本包僅包含實際上傳並取回的檔案；原始內容未重新編碼、裁切或去背。",
+    "第三階段的 image_generation_content ID 並非可用的附件。",
+    "references 僅供設計參考，不是正式可互動圖層。",
+    "PDF 與現有 JSON 是否相符須由 Claude Code 執行 A05 驗證。"
+  ],
+  "files": [
+    {
+      "path": "backgrounds/scene01-standby-background.jpeg",
+      "original_filename": "5373C2C7-22B0-47A1-8B3D-C50D07F95BAD.jpeg",
+      "category": "background",
+      "size_bytes": 550524,
+      "sha256": "0508bb93e8e7fd4cf3b755154ea50bcfdc6395f28f5f762f5ceb0b7344430caa",
+      "description": "Scene 01：待機，右側聖誕樹，左側留白",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene01-standby-background.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene03-dining-background.jpeg",
+      "original_filename": "DD316D4F-4917-42F0-ADA3-08847C18A9D4.jpeg",
+      "category": "background",
+      "size_bytes": 729591,
+      "sha256": "b6dd98553b3b0a4d4d27af0783446b47a722601a06aabe1be752c7d1b56faaad",
+      "description": "Scene 03：午宴壁爐與聖誕樹",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene03-dining-background.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene05-zhuyin-stage.jpeg",
+      "original_filename": "0957C0D4-CF12-49EA-B00E-4AC576ABE0FE.jpeg",
+      "category": "background",
+      "size_bytes": 757285,
+      "sha256": "854b9bb8a23945e9a2b0ceeda694f3e737eceafb74eaf57642951853a33e4a36",
+      "description": "Scene 05：黃銅齒輪與星軌解密舞台",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene05-zhuyin-stage.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene06-quiz-stage.jpeg",
+      "original_filename": "081A7A50-D4CA-4A7E-9A5B-74FCD3B615DA.jpeg",
+      "category": "background",
+      "size_bytes": 792852,
+      "sha256": "d4f3f663b23becca4552ef519ea654aa22983f32b65e7617af7a1a4598c66eef",
+      "description": "Scene 06：空白攝影棚搶答舞台",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene06-quiz-stage.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene07-mystery-stage.jpeg",
+      "original_filename": "662F42B7-FA4B-43B4-865C-827B8586E2EE.jpeg",
+      "category": "background",
+      "size_bytes": 361850,
+      "sha256": "b6a8f67455ec2604e244840cd89b54253fe0e3d5f18d5ede380964654caf5103",
+      "description": "Scene 07：暗燈單一聚光燈",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene07-mystery-stage.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene08-finale-stage.jpeg",
+      "original_filename": "E7B30D8A-41D0-4D26-BD84-9D90ED88CA58.jpeg",
+      "category": "background",
+      "size_bytes": 768756,
+      "sha256": "f4d4d6c921c9f7a72b9b5e73ca143d5803d412d82c1da5d81968e8d36f281546",
+      "description": "Scene 08：極光劇院空舞台",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene08-finale-stage.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "backgrounds/scene09-closing-background.jpeg",
+      "original_filename": "8B73B251-D3B8-4137-82FA-D42AEE770DE4.jpeg",
+      "category": "background",
+      "size_bytes": 716473,
+      "sha256": "fb4258ab0e7e0c9bcd7bd23044a5d738d59db337e771e94d86bbe54bab0aa87a",
+      "description": "Scene 09：雙側聖誕樹及極光合照背景",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false,
+      "intended_production_filename": "scene09-closing-background.webp",
+      "processing_required": "依正式規格檢查比例、轉 WebP；保留原始檔案不覆寫"
+    },
+    {
+      "path": "references/scene01-standby-mockup.jpeg",
+      "original_filename": "5198F8AC-B2B5-472D-B8C2-3F641B65C350(1).jpeg",
+      "category": "reference",
+      "size_bytes": 681070,
+      "sha256": "64e61457faa6498fab0e197802277aae204884f9f33b6480ea266a8d0fa26a35",
+      "description": "第一階段待機主視覺；置中聖誕樹，非修正版背景",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false
+    },
+    {
+      "path": "references/scene02-opening-climax-mockup.jpeg",
+      "original_filename": "11C22083-9FC3-43F3-9C0C-D30AB4B7C328(1).jpeg",
+      "category": "reference",
+      "size_bytes": 858116,
+      "sha256": "67c01dc2f41b422a973783682c49783cfd621bfbac6a73887ba11507fafe1e81",
+      "description": "第一階段開場高潮概念圖；可參考運鏡，非分層素材",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false
+    },
+    {
+      "path": "references/scene04-bingo-mockup.jpeg",
+      "original_filename": "7D886B6B-FF48-41B1-A452-3B4BF351731D(1).jpeg",
+      "category": "reference",
+      "size_bytes": 812200,
+      "sha256": "57da7f140f7366709e8f11f0a857616d526b45f983a192e4ff2dc4cd3267f0bd",
+      "description": "第一階段 Bingo 示意圖，含固定標題、號碼及抽球機，不可當正式抽號背景",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false
+    },
+    {
+      "path": "references/scene08-finale-mockup.webp",
+      "original_filename": "37F742E3-CF23-4DC8-88BC-C29462FEB4E9(1).webp",
+      "category": "reference",
+      "size_bytes": 266902,
+      "sha256": "86d4cc16fec5cb2b8eabc395851ac5fef30d9996317ae54885bbf61a015a3523",
+      "description": "第一階段揭曉高潮示意圖，含固定文字和紅綠禮物盒",
+      "format": "WEBP",
+      "width": 1536,
+      "height": 864,
+      "mode": "RGB",
+      "has_alpha": false
+    },
+    {
+      "path": "references/host-view-mockup.jpeg",
+      "original_filename": "7ECF9B7F-7859-404A-A48D-660148A68D42.jpeg",
+      "category": "reference",
+      "size_bytes": 1130189,
+      "sha256": "f7cd9c81794b31134394dc3e7755bdfcc5bd71ec857c4fc2150ef3372a47745a",
+      "description": "第二階段主持人控制台示意圖；畫面內固定資訊僅供參考",
+      "format": "JPEG",
+      "width": 2688,
+      "height": 1512,
+      "mode": "RGB",
+      "has_alpha": false
+    },
+    {
+      "path": "print/Christmas-Bingo-5x5-Host.pdf",
+      "original_filename": "Christmas-Bingo-5x5-Host.pdf",
+      "category": "print",
+      "size_bytes": 922733,
+      "sha256": "3eddb057a6899498870922730875789ff8f901c4a6e59214fe6c275cd6828dc2",
+      "description": "先前製作的主持人用 Bingo PDF，待 Claude 比對 JSON",
+      "format": "PDF"
+    },
+    {
+      "path": "print/Christmas-Bingo-5x5-Player-Cards.pdf",
+      "original_filename": "Christmas-Bingo-5x5-Player-Cards.pdf",
+      "category": "print",
+      "size_bytes": 1020004,
+      "sha256": "03694639eb73221234739785a27d0047516ee78839a0b15ed4df1d25a14c19b2",
+      "description": "先前製作的玩家用 Bingo 紙卡 PDF，待 Claude 比對 JSON",
+      "format": "PDF"
+    }
+  ],
+  "missing": [
+    {
+      "expected_path": "backgrounds/scene04-bingo-stage.webp",
+      "description": "第三階段 Bingo 空舞台",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/bingo-machine.png",
+      "description": "抽球機",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/bingo-ball-gold.png",
+      "description": "香檳金球",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/bingo-ball-red.png",
+      "description": "酒紅球",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/bingo-ball-green.png",
+      "description": "聖誕綠球",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/santa-character.png",
+      "description": "聖誕老人",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/gift-green-body.png",
+      "description": "綠盒身",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/gift-green-lid.png",
+      "description": "綠盒蓋",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/gift-red-body.png",
+      "description": "紅盒身",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "objects/gift-red-lid.png",
+      "description": "紅盒蓋",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/opening-night-sky.webp",
+      "description": "開場星空",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/opening-santa-sleigh.png",
+      "description": "開場雪橇",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/opening-christmas-tree.png",
+      "description": "開場聖誕樹",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/opening-gift-group.png",
+      "description": "開場禮物組",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/scene02-opening-part01.mp4",
+      "description": "選用開場影片第一段",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "opening/scene02-opening-part02.mp4",
+      "description": "選用開場影片第二段",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "audio/",
+      "description": "音樂及音效來源檔",
+      "status": "not_provided"
+    },
+    {
+      "expected_path": "fonts/",
+      "description": "離線字型來源檔",
+      "status": "not_provided"
+    }
+  ]
+}

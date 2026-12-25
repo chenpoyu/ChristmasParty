@@ -1,0 +1,1081 @@
+{
+  "schemaVersion": 2,
+  "locale": "zh-TW",
+  "status": "approved-gate2.1-2026-12-22",
+  "rules": {
+    "defaultOrder": {
+      "zhuyin": [
+        "M01",
+        "S01",
+        "N01",
+        "M02",
+        "S03",
+        "N03",
+        "M03",
+        "S04",
+        "N05",
+        "M05",
+        "S05",
+        "N06"
+      ],
+      "quiz": [
+        "Q01",
+        "Q07",
+        "Q14",
+        "Q08",
+        "Q03",
+        "Q09",
+        "Q16",
+        "Q04",
+        "Q17",
+        "Q05",
+        "Q11",
+        "Q18"
+      ]
+    },
+    "backups": {
+      "zhuyin": [
+        "M04",
+        "M06",
+        "S02",
+        "S06",
+        "N02",
+        "N04"
+      ],
+      "quiz": [
+        "Q02",
+        "Q06",
+        "Q10",
+        "Q12",
+        "Q13",
+        "Q15"
+      ]
+    },
+    "points": {
+      "low": 1,
+      "mid": 2,
+      "high": 3
+    },
+    "durationSeconds": {
+      "low": 15,
+      "mid": 20,
+      "high": 30
+    },
+    "zhuyinLength": {
+      "low": [
+        3,
+        4
+      ],
+      "mid": [
+        5,
+        5
+      ],
+      "high": [
+        6,
+        7
+      ]
+    },
+    "warmupScored": false,
+    "oneScorerPerQuestion": true,
+    "wrongAnswerPenalty": 0,
+    "awards": {
+      "zhuyin": 3,
+      "quiz": 3
+    },
+    "note": "注音為每個中文字國語發音的首個注音符號。答對者得該題完整積分；答錯不扣分但本題不得再搶；超時不自動判定。歌曲題只用歌名、歌手與描述，不播放歌曲。"
+  },
+  "sources": {
+    "checkedAt": "2026-12-22",
+    "checkedBy": "主辦方（Gate 2.1 指令）",
+    "usage": "題庫參考資料；正式活動不連線查詢",
+    "links": [
+      {
+        "title": "Google 台灣 2026 年度搜尋排行榜",
+        "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2026-year-in-search/"
+      },
+      {
+        "title": "中央社 2026 年度搜尋排行榜報導（含嘉義皮克敏、鳴日號）",
+        "url": "https://www.cna.com.tw/news/ait/202612090085.aspx"
+      },
+      {
+        "title": "2026 新北歡樂耶誕城官方資訊",
+        "url": "https://newtaipei.travel/zh-tw/calendar/detail/4068"
+      },
+      {
+        "title": "新北歡樂耶誕城合作角色官方公告",
+        "url": "https://christmasland.ntpc.gov.tw/news-detail.php?i=240"
+      },
+      {
+        "title": "Netflix《赤手獨攀台北101：直播》",
+        "url": "https://www.netflix.com/tw/title/81987107"
+      },
+      {
+        "title": "第37屆金曲獎得獎名單",
+        "url": "https://www.cna.com.tw/news/amov/202606275004.aspx"
+      }
+    ]
+  },
+  "zhuyin": [
+    {
+      "id": "W00",
+      "label": "暖身題",
+      "role": "warmup",
+      "difficulty": "low",
+      "points": 0,
+      "category": "暖身示範",
+      "code": [
+        "ㄏ",
+        "ㄌ",
+        "ㄉ"
+      ],
+      "answer": "紅綠燈",
+      "hint": "每天出門在外，路上有個設備，不管你是老闆還是員工，都得乖乖聽它的指示。",
+      "extraHint": "",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint",
+      "scored": false
+    },
+    {
+      "id": "M01",
+      "label": "電影",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "category": "電影",
+      "code": [
+        "ㄒ",
+        "ㄍ",
+        "ㄉ",
+        "ㄐ"
+      ],
+      "answer": "小鬼當家",
+      "hint": "一家人開心出國過聖誕節，到了目的地才發現，竟然把一位小朋友留在家中。",
+      "extraHint": "小朋友獨自在家對付兩名笨賊。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "M02",
+      "label": "電影",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "category": "電影",
+      "code": [
+        "ㄊ",
+        "ㄉ",
+        "ㄋ",
+        "ㄏ"
+      ],
+      "answer": "鐵達尼號",
+      "hint": "一場浪漫的豪華郵輪旅行，最後卻成為令人難忘的愛情悲劇。",
+      "extraHint": "傑克與蘿絲的故事。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "M03",
+      "label": "電影",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "電影",
+      "code": [
+        "ㄓ",
+        "ㄌ",
+        "ㄐ",
+        "ㄍ",
+        "ㄩ"
+      ],
+      "answer": "侏羅紀公園",
+      "hint": "假如公司接到一座特殊園區的 AI 辨識需求，客戶要求辨識的不是汽車，也不是人，而是恐龍。",
+      "extraHint": "一座史前生物樂園。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "M04",
+      "label": "電影",
+      "role": "backup",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "電影",
+      "code": [
+        "ㄨ",
+        "ㄐ",
+        "ㄗ",
+        "ㄉ",
+        "ㄩ"
+      ],
+      "answer": "玩具總動員",
+      "hint": "當人類離開房間後，原本一動也不動的物品，竟然開始了自己的冒險。",
+      "extraHint": "胡迪與巴斯光年。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "M05",
+      "label": "電影",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "category": "電影",
+      "code": [
+        "ㄅ",
+        "ㄎ",
+        "ㄋ",
+        "ㄉ",
+        "ㄖ",
+        "ㄨ"
+      ],
+      "answer": "不可能的任務",
+      "hint": "主角每次都接到難以完成的工作，還經常需要攀爬高樓、潛入秘密基地。",
+      "extraHint": "湯姆克魯斯主演的經典電影系列。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "M06",
+      "label": "電影",
+      "role": "backup",
+      "difficulty": "high",
+      "points": 3,
+      "category": "電影",
+      "code": [
+        "ㄧ",
+        "ㄍ",
+        "ㄋ",
+        "ㄗ",
+        "ㄏ",
+        "ㄔ",
+        "ㄊ"
+      ],
+      "answer": "陽光女子合唱團",
+      "hint": "這部國片與歌唱有關，其主題曲《幸福在歌唱》獲得 2026 年金曲獎年度歌曲獎。",
+      "extraHint": "是七個字的台灣電影名稱。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S01",
+      "label": "歌曲",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "category": "歌曲",
+      "code": [
+        "ㄒ",
+        "ㄒ",
+        "ㄩ"
+      ],
+      "answer": "小幸運",
+      "hint": "一部青春校園電影帶紅的歌曲，演唱者是田馥甄。",
+      "extraHint": "電影《我的少女時代》的歌曲。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S02",
+      "label": "歌曲",
+      "role": "backup",
+      "difficulty": "low",
+      "points": 1,
+      "category": "歌曲",
+      "code": [
+        "ㄏ",
+        "ㄎ",
+        "ㄊ",
+        "ㄎ"
+      ],
+      "answer": "海闊天空",
+      "hint": "如果小明今天想挑戰一首經典粵語搖滾歌曲，Beyond 的這首作品是一個熱門選擇。",
+      "extraHint": "歌名與大海、天空有關。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S03",
+      "label": "歌曲",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "歌曲",
+      "code": [
+        "ㄓ",
+        "ㄕ",
+        "ㄏ",
+        "ㄧ",
+        "ㄋ"
+      ],
+      "answer": "至少還有你",
+      "hint": "一首林憶蓮的經典情歌，描述即使失去其他事物，仍有珍惜的人陪在身邊。",
+      "extraHint": "歌名強調仍然擁有重要的人。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S04",
+      "label": "歌曲",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "歌曲",
+      "code": [
+        "ㄞ",
+        "ㄆ",
+        "ㄘ",
+        "ㄏ",
+        "ㄧ"
+      ],
+      "answer": "愛拼才會贏",
+      "hint": "一首台灣經典台語勵志歌曲，很適合送給努力工作了一整年的同仁。",
+      "extraHint": "歌名鼓勵大家努力才有機會成功。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S05",
+      "label": "歌曲",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "category": "歌曲",
+      "code": [
+        "ㄩ",
+        "ㄌ",
+        "ㄉ",
+        "ㄅ",
+        "ㄨ",
+        "ㄉ",
+        "ㄒ"
+      ],
+      "answer": "月亮代表我的心",
+      "hint": "鄧麗君的經典代表作，用夜空中的天體來表達感情。",
+      "extraHint": "一首七個字的經典華語情歌。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "S06",
+      "label": "歌曲",
+      "role": "backup",
+      "difficulty": "high",
+      "points": 3,
+      "category": "歌曲",
+      "code": [
+        "ㄨ",
+        "ㄉ",
+        "ㄨ",
+        "ㄌ",
+        "ㄅ",
+        "ㄕ",
+        "ㄇ"
+      ],
+      "answer": "我的未來不是夢",
+      "hint": "張雨生的經典作品，充滿對人生與未來的期待。",
+      "extraHint": "一首鼓勵自己追求理想的歌曲。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N01",
+      "label": "台灣熱搜・AI 科技",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄏ",
+        "ㄖ",
+        "ㄒ"
+      ],
+      "answer": "黃仁勳",
+      "hint": "今年再度登上台灣 Google 熱搜榜的科技界名人，也是輝達的重要代表人物。",
+      "extraHint": "與 NVIDIA 及 AI 晶片有關。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N02",
+      "label": "台灣熱搜・AI 科技",
+      "role": "backup",
+      "difficulty": "low",
+      "points": 1,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄆ",
+        "ㄎ",
+        "ㄇ"
+      ],
+      "answer": "皮克敏",
+      "hint": "今年嘉義的旅遊熱搜出現一款鼓勵大家出門走路、收集可愛小生物的手機遊戲。",
+      "extraHint": "來自任天堂的遊戲系列。",
+      "durationSeconds": 15,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N03",
+      "label": "台灣熱搜・AI 科技",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄖ",
+        "ㄒ",
+        "ㄐ",
+        "ㄑ",
+        "ㄖ"
+      ],
+      "answer": "人形機器人",
+      "hint": "科技公司正在研發一種新型態的員工，有雙手、雙腳，可以搬運物品，卻不需要請假。",
+      "extraHint": "外觀及動作模仿人類。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N04",
+      "label": "台灣熱搜・AI 科技",
+      "role": "backup",
+      "difficulty": "mid",
+      "points": 2,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄨ",
+        "ㄖ",
+        "ㄐ",
+        "ㄔ",
+        "ㄔ"
+      ],
+      "answer": "無人計程車",
+      "hint": "如果有一天你透過手機叫車，上車後才發現駕駛座上根本沒有人，車子卻能自己載你到目的地。",
+      "extraHint": "結合自動駕駛與叫車服務。",
+      "durationSeconds": 20,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N05",
+      "label": "台灣熱搜・AI 科技",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄕ",
+        "ㄔ",
+        "ㄕ",
+        "ㄖ",
+        "ㄍ",
+        "ㄓ",
+        "ㄏ"
+      ],
+      "answer": "生成式人工智慧",
+      "hint": "以前的 AI 可以辨識聖誕圖片，現在的 AI 甚至能幫忙創作圖片、寫故事、製作影片。",
+      "extraHint": "這類 AI 技術的完整中文名稱。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    },
+    {
+      "id": "N06",
+      "label": "台灣熱搜・AI 科技",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "category": "台灣熱搜・AI 科技",
+      "code": [
+        "ㄒ",
+        "ㄅ",
+        "ㄏ",
+        "ㄌ",
+        "ㄧ",
+        "ㄉ",
+        "ㄔ"
+      ],
+      "answer": "新北歡樂耶誕城",
+      "hint": "每年到了年底，板橋就會出現大量燈飾、光雕秀及拍照人潮，今年活動也持續至 12 月 27 日。",
+      "extraHint": "台灣知名的大型聖誕節慶活動。",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "answerPolicy": "hostMatchAllZhuyinAndHint"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q01",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "《冰雪奇緣》中的雪寶，其實是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "北極熊"
+        },
+        {
+          "key": "B",
+          "text": "雪人"
+        },
+        {
+          "key": "C",
+          "text": "馴鹿"
+        },
+        {
+          "key": "D",
+          "text": "冰雕師"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q02",
+      "role": "backup",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "電影《海底總動員》的主角尼莫，是哪一種魚？",
+      "options": [
+        {
+          "key": "A",
+          "text": "小丑魚"
+        },
+        {
+          "key": "B",
+          "text": "鮭魚"
+        },
+        {
+          "key": "C",
+          "text": "金魚"
+        },
+        {
+          "key": "D",
+          "text": "鯊魚"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q03",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "在電影《功夫熊貓》中，阿波成為神龍大俠之前，原本在家裡幫忙經營什麼店？",
+      "options": [
+        {
+          "key": "A",
+          "text": "包子店"
+        },
+        {
+          "key": "B",
+          "text": "麵店"
+        },
+        {
+          "key": "C",
+          "text": "武術館"
+        },
+        {
+          "key": "D",
+          "text": "茶館"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q04",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "在周潤發主演的電影《賭神》中，賭神高進最具代表性的飲食習慣是吃什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "巧克力"
+        },
+        {
+          "key": "B",
+          "text": "洋芋片"
+        },
+        {
+          "key": "C",
+          "text": "口香糖"
+        },
+        {
+          "key": "D",
+          "text": "花生"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q05",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "電影《阿甘正傳》的主角阿甘，是由哪位演員飾演？",
+      "options": [
+        {
+          "key": "A",
+          "text": "湯姆克魯斯"
+        },
+        {
+          "key": "B",
+          "text": "湯姆漢克斯"
+        },
+        {
+          "key": "C",
+          "text": "布萊德彼特"
+        },
+        {
+          "key": "D",
+          "text": "李奧納多狄卡皮歐"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false
+    },
+    {
+      "id": "Q06",
+      "role": "backup",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "電影",
+      "prompt": "在電影《哈利波特》中，霍格華茲魔法學校的學生通常從哪個月台搭乘特快車？",
+      "options": [
+        {
+          "key": "A",
+          "text": "第7月台"
+        },
+        {
+          "key": "B",
+          "text": "第8又1/2月台"
+        },
+        {
+          "key": "C",
+          "text": "第9又3/4月台"
+        },
+        {
+          "key": "D",
+          "text": "第10月台"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false
+    },
+    {
+      "id": "Q07",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "小明想點一首《吻別》，應該搜尋哪位歌手的經典版本？",
+      "options": [
+        {
+          "key": "A",
+          "text": "劉德華"
+        },
+        {
+          "key": "B",
+          "text": "張學友"
+        },
+        {
+          "key": "C",
+          "text": "郭富城"
+        },
+        {
+          "key": "D",
+          "text": "任賢齊"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q08",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "《稻香》是哪位歌手的作品？",
+      "options": [
+        {
+          "key": "A",
+          "text": "周杰倫"
+        },
+        {
+          "key": "B",
+          "text": "林俊傑"
+        },
+        {
+          "key": "C",
+          "text": "王力宏"
+        },
+        {
+          "key": "D",
+          "text": "陶喆"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q09",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "《聽海》是哪位女歌手的代表歌曲？",
+      "options": [
+        {
+          "key": "A",
+          "text": "梁靜茹"
+        },
+        {
+          "key": "B",
+          "text": "蔡依林"
+        },
+        {
+          "key": "C",
+          "text": "孫燕姿"
+        },
+        {
+          "key": "D",
+          "text": "張惠妹"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q10",
+      "role": "backup",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "《挪威的森林》是哪位歌手的經典歌曲？",
+      "options": [
+        {
+          "key": "A",
+          "text": "李宗盛"
+        },
+        {
+          "key": "B",
+          "text": "羅大佑"
+        },
+        {
+          "key": "C",
+          "text": "伍佰"
+        },
+        {
+          "key": "D",
+          "text": "周華健"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q11",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "《最浪漫的事》是由哪位女歌手演唱而廣為人知？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趙詠華"
+        },
+        {
+          "key": "B",
+          "text": "蘇慧倫"
+        },
+        {
+          "key": "C",
+          "text": "萬芳"
+        },
+        {
+          "key": "D",
+          "text": "彭佳慧"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false
+    },
+    {
+      "id": "Q12",
+      "role": "backup",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "歌曲",
+      "prompt": "以下哪一首歌曲是五月天的作品？",
+      "options": [
+        {
+          "key": "A",
+          "text": "十年"
+        },
+        {
+          "key": "B",
+          "text": "江南"
+        },
+        {
+          "key": "C",
+          "text": "勇氣"
+        },
+        {
+          "key": "D",
+          "text": "突然好想你"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false
+    },
+    {
+      "id": "Q13",
+      "role": "backup",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "2026 年新北歡樂耶誕城與哪個知名的可愛角色系列合作？",
+      "options": [
+        {
+          "key": "A",
+          "text": "史努比"
+        },
+        {
+          "key": "B",
+          "text": "哆啦A夢"
+        },
+        {
+          "key": "C",
+          "text": "卡娜赫拉的小動物"
+        },
+        {
+          "key": "D",
+          "text": "蠟筆小新"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q14",
+      "role": "recommended",
+      "difficulty": "low",
+      "points": 1,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "Google 公布的 2026 年台灣快速竄升搜尋關鍵字排行榜中，哪個 AI 工具排名第二？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ChatGPT"
+        },
+        {
+          "key": "B",
+          "text": "Gemini"
+        },
+        {
+          "key": "C",
+          "text": "Claude"
+        },
+        {
+          "key": "D",
+          "text": "Copilot"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 15,
+      "needsReview": false
+    },
+    {
+      "id": "Q15",
+      "role": "backup",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "今年艾力克斯霍諾德挑戰攀登台北101，相關節目是透過哪個影音平台直播？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Disney+"
+        },
+        {
+          "key": "B",
+          "text": "YouTube"
+        },
+        {
+          "key": "C",
+          "text": "TikTok"
+        },
+        {
+          "key": "D",
+          "text": "Netflix"
+        }
+      ],
+      "correctKey": "D",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q16",
+      "role": "recommended",
+      "difficulty": "mid",
+      "points": 2,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "如果請 AI 推薦公司附近的餐廳，它竟然提供一家根本不存在的餐廳，甚至還編出了地址和評論。這種現象通常稱為什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "AI 幻覺"
+        },
+        {
+          "key": "B",
+          "text": "GPS 漂移"
+        },
+        {
+          "key": "C",
+          "text": "雲端運算"
+        },
+        {
+          "key": "D",
+          "text": "影像辨識"
+        }
+      ],
+      "correctKey": "A",
+      "explanation": "",
+      "durationSeconds": 20,
+      "needsReview": false
+    },
+    {
+      "id": "Q17",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "今年台灣旅遊搜尋趨勢中，出現了「鳴日號」這個名稱。請問它是什麼交通工具？",
+      "options": [
+        {
+          "key": "A",
+          "text": "觀光郵輪"
+        },
+        {
+          "key": "B",
+          "text": "觀光列車"
+        },
+        {
+          "key": "C",
+          "text": "觀光巴士"
+        },
+        {
+          "key": "D",
+          "text": "觀光纜車"
+        }
+      ],
+      "correctKey": "B",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false
+    },
+    {
+      "id": "Q18",
+      "role": "recommended",
+      "difficulty": "high",
+      "points": 3,
+      "type": "choice",
+      "category": "台灣熱搜・AI 科技",
+      "prompt": "假設有人利用 AI 製作影片，讓小明看起來正在唱一首他從未唱過的歌曲，甚至連聲音都模仿得十分相似。這類技術通常稱為什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "影像壓縮"
+        },
+        {
+          "key": "B",
+          "text": "語音轉文字"
+        },
+        {
+          "key": "C",
+          "text": "深度偽造（Deepfake）"
+        },
+        {
+          "key": "D",
+          "text": "雲端備份"
+        }
+      ],
+      "correctKey": "C",
+      "explanation": "",
+      "durationSeconds": 30,
+      "needsReview": false,
+      "hostNote": "純屬假設情境；不得實際產生小明的聲音或影像。"
+    }
+  ]
+}

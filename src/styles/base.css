@@ -1,0 +1,15 @@
+:root {
+  --night: #0b132b;
+  --pine: #0e3b2e;
+  --wine: #6b1d2c;
+  --gold: #d4af37;
+  --gold-hi: #f6e27a;
+  --cream: #fff8e7;
+  --host-bg: #0f172a;
+  --font-zh: 'Noto Sans TC', 'Microsoft JhengHei UI', 'Microsoft JhengHei', sans-serif;
+  --font-en: 'Cinzel', 'Noto Sans TC', Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; height: 100%; }
+body { font-family: var(--font-zh); background: #000; color: var(--cream); -webkit-font-smoothing: antialiased; }
+button { font-family: inherit; }
